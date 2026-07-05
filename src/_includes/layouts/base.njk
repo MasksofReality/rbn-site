@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} · Requiem by Night</title>
+  <meta name="description" content="{{ description or 'A homebrewed World of Darkness roleplay chronicle set in Basilica Purgatory, 200 TE.' }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/">
+        <span class="wordmark-main">Requiem by Night</span>
+        <span class="wordmark-sub">Basilica Purgatory · 200 TE</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav">
+        <div class="nav-group">
+          <span class="nav-group-label">The Sim</span>
+          <a href="/the-sim/welcome/">Welcome</a>
+          <a href="/the-sim/mature-content-warning/">Mature Content Warning</a>
+          <a href="/the-sim/rules-of-engagement/">Rules of Engagement</a>
+        </div>
+        <div class="nav-group">
+          <span class="nav-group-label">The World</span>
+          <a href="/the-world/world-bible/">World Bible</a>
+          <a href="/the-world/timeline/">Timeline</a>
+          <a href="/the-world/glossary/">Glossary</a>
+        </div>
+        <div class="nav-group">
+          <span class="nav-group-label">Denizens</span>
+          <a href="/denizens/vampire/">Vampire</a>
+          <a href="/denizens/werewolf/">Werewolf</a>
+          <a href="/denizens/lost/">Lost</a>
+          <a href="/denizens/hellion/">Hellion</a>
+          <a href="/denizens/gifted/">Gifted</a>
+          <a href="/denizens/mortals/">Mortals</a>
+          <a href="/denizens/hunter/">Hunter</a>
+          <a href="/denizens/half-damned/">Half-Damned</a>
+        </div>
+        <a class="nav-standalone" href="/factions/">Factions</a>
+        <a class="nav-standalone" href="/character-creation/">Character Creation</a>
+      </nav>
+    </div>
+    <div class="signal-line" aria-hidden="true">
+      <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+        <path class="signal-path" d="M0,20 L100,20 L120,4 L140,36 L160,20 L260,20 L280,8 L300,32 L320,20 L420,20 L440,2 L460,38 L480,20 L1200,20" />
+      </svg>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="signal-line signal-line--footer" aria-hidden="true">
+      <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+        <path class="signal-path" d="M0,20 L140,20 L160,36 L180,4 L200,20 L300,20 L320,32 L340,8 L360,20 L1200,20" />
+      </svg>
+    </div>
+    <p>Requiem by Night is a fan-made, non-commercial homebrew chronicle. World of Darkness remains a property of White Wolf Publishing and Paradox Interactive.</p>
+    <p><a href="/contact/">Contact the Staff</a></p>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
