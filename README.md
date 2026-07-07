@@ -43,10 +43,13 @@ npm run build
 
 ## Known open items (see also the in-page callout boxes marked "A note for staff")
 
-- **Cathayan → Hellion:** the site uses "Hellion" for the Hungry Dead splat per Kai's direction, following the newer Hellion Stat Info doc (Ego/Shadow, Thousand Hells). Older docs (World Bible, Character Creation Guide, Factions doc) describe an overlapping concept under the name "Cathayan" with a different mechanical system (five Dharmas: Devil-Tiger, Crane, Shadowsong, Dragon, Living Earth) and a distinct history tying Cathayans to building the God-Machine. Worth a pass to decide how much of that older history carries over.
 - **Faction list conflict:** two versions exist across source docs. This site uses Veil Keepers / Ashen Court / Sovereign Club / Searu Institute / Circle of Bone and Ivy (the more detailed doc). An older draft used Thorned Circle / God Machine Guild / Lost Mirror instead of the last three.
 - **Timeline date discrepancies:** a few dates (e.g. Basilica Purgatory's founding year) differ slightly between source docs. The site currently follows the World Bible's dates.
 - **Naming collision:** the city is now "Basilica Purgatory" and there's also a separate "Isle of Purgatory" nearby. Both names are intentional per Kai's direction, but worth double-checking this doesn't confuse new players.
+
+## Resolved
+
+- **Cathayan → Hellion (resolved):** Kai confirmed Cathayan is retired sitewide in favor of Hellion, using the newer Hellion Stat Info doc as canon (Ego/Shadow dual souls, Essence, Thousand Hells, five Dharma paths: Devil Tiger, Incandescent Owl, Hymn of the Autumnal Vigil, Song of the Dancing Dragon, Spirit of the Living Earth, plus the Rare path of a Thousand Whispers). The old "Cathayan/Quejin" five-Dharma system (Devil-Tiger, Resplendent Crane, Shadowsong, Thrashing Dragon, Living Earth) referenced in the World Bible, Character Creation Guide, and Factions doc is superseded — those source docs still contain the old references and should be updated to match if anyone edits them directly.
 
 ## Content not on this public site (by design)
 

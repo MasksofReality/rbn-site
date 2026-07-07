@@ -68,7 +68,7 @@ This is not a standard World of Darkness setting. Many familiar terms have chang
 
 **Wyrd-born** — True Fae, the most powerful Fae beings. Storyteller-controlled only — not playable. The bana'Shee of the Isle of Purgatory is a Wyrd-born.
 
-**Hellion** — The Hungry Dead. Beings who have died, endured the Thousand Hells, and returned changed — dual-natured, driven by Dharma, sustained by Essence. Not vampires, though both are undead. Organize by Dharma path rather than Court.
+**Hellion** — The Hungry Dead. Beings who have died, endured the Thousand Hells, and returned changed — dual-natured, driven by Dharma, sustained by Essence. Not vampires, though both are undead. Five common Dharma paths: Devil Tiger, Incandescent Owl, Hymn of the Autumnal Vigil, Song of the Dancing Dragon, and Spirit of the Living Earth, plus the Rare path of a Thousand Whispers. See the [Hellion](/denizens/hellion/) page for details.
 
 **Sorcerers** — Practitioners of hedge magic derived from pacts and structured schools rather than the self. Six Schools: Artificers, Augurs, Druids, Ossians, Wayfarers, and Fury Shapers.
 
@@ -79,10 +79,6 @@ This is not a standard World of Darkness setting. Many familiar terms have chang
 **Hunters** — Don't hunt supernaturals to destroy them; they maintain balance and keep the Veil intact. Four types: Mundane Hunters, the Imbued, the Shih, and Bystanders.
 
 **Half-Damned** — Humans with one foot in the supernatural world: Kinfolk, Ghouls, Projectors, and Dhampir.
-
-<div class="callout callout--rare">
-<strong>A note for staff:</strong> older lore documents use "Cathayan" for the Hungry Dead splat with Dharma paths named Devil-Tiger, Resplendent Crane, Shadowsong, Thrashing Dragon, and Living Earth. The current Hellion crunch document uses different Dharma names. These should be reconciled into one canonical list before Grand Opening — flagging here so it doesn't get lost.
-</div>
 
 ## Common Abbreviations
 
